@@ -8,6 +8,10 @@ list2 = ["Tadaa", "3", 7.0, "-8", 13, "42"] # Adding some bad data to this one, 
 validator1 = UserInputValidator(list1)
 validator2 = UserInputValidator(list2)
 
+# Call the methods on the validators.
+print(validator1.validate_positive_integers())
+print(validator2.validate_positive_integers())
+
 # Add pi to extra.txt, a separate file.
 # Have to include the folder name to place it correctly so it can be properly ignored.
 with open("PSD Task 5/extra.txt", 'w') as file:
