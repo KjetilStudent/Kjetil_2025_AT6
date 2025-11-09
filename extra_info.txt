@@ -1,0 +1,7 @@
+UserInputValidator class. Takes a list of strings on initiation.
+
+validate_positive_integers method iterates through the list, finding all positive integers and adds them to a new list.
+- Only accepts strings that contain positive integers. Ignores int types in the list.
+
+__print_validation_message method. Private method, called from validate_positive_integers.
+- Prints a message confirming the operation is complete, and how many valid integers it found.
